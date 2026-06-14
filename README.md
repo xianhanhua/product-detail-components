@@ -1,1 +1,25 @@
-# product-detail-components
+# 商品详情页组件通信示例
+
+本项目用于完成“商品详情页父组件向子组件传值”的实验任务。项目使用 Vue 3 CDN 版本实现，不需要安装依赖，直接双击 `打开项目.bat` 即可运行。
+
+## 功能
+
+- 商品详情页父组件：`ProductDetail`
+- 促销标签子组件：`PromotionTags`
+- 倒计时子组件：`CountdownTimer`
+- 父组件通过 props 向两个子组件传递商品促销信息
+- 倒计时组件根据促销结束时间实时刷新
+
+## 运行
+
+双击：
+
+```text
+打开项目.bat
+```
+
+或打开：
+
+```text
+src/index.html
+```
